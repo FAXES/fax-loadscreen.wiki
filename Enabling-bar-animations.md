@@ -2,7 +2,7 @@
 Open index.html
 
 ### 2.
-Remove `<!--` from line 103 and `-->` from line 109.
+Remove `<!--` from line 57 and `-->` from line 63.
 
 ### 3.
 Save and restart the resource.
